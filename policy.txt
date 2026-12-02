@@ -6,6 +6,6 @@ Policy Type: Health Insurance
 
 Policy Duration: 1 Year
 
-Coverage Amount: 5000
+Coverage Amount: 150000
 
 Policy Status: Active
