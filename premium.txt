@@ -1,0 +1,7 @@
+New Premium Calculation
+
+Policy Type: Health Insurance
+
+Base Premium: 15000
+
+Additional Cover: 20000
