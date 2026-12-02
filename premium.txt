@@ -4,4 +4,4 @@ Policy Type: Health Insurance
 
 Base Premium: 15000
 
-Additional Cover: 2000
+Additional Cover: 200000
