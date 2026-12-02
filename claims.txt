@@ -10,4 +10,4 @@ Claim Amount: 75000
 
 Claim Status: Under Review
 
-Claim Verification: Mandatory
+Claim Verification: Absolutely Mandatory
