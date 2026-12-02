@@ -1,0 +1,11 @@
+Claim Management – Version 2
+
+Claim ID: CLM002
+
+Customer ID: CUST102
+
+Claim Type: Vehicle Accident
+
+Claim Amount: 75000
+
+Claim Status: Under Review
